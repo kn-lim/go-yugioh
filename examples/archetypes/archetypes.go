@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/Doarakko/go-yugioh/yugioh"
+	"github.com/kn-lim/go-yugioh"
 )
 
 func main() {

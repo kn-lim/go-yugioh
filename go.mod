@@ -1,6 +1,6 @@
-module github.com/Doarakko/go-yugioh
+module github.com/kn-lim/go-yugioh
 
-go 1.17
+go 1.27
 
 require (
 	github.com/go-playground/validator/v10 v10.23.0
