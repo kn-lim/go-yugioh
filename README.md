@@ -1,12 +1,12 @@
 # go-yugioh
 
-[![GoDoc](https://godoc.org/github.com/Doarakko/go-yugioh?status.svg)](https://pkg.go.dev/github.com/Doarakko/go-yugioh/yugioh)
-[![Go Report Card](https://goreportcard.com/badge/github.com/Doarakko/go-yugioh)](https://goreportcard.com/report/github.com/Doarakko/go-yugioh)
-![golangci-lint](https://github.com/Doarakko/go-yugioh/workflows/golangci-lint/badge.svg)
+![Go](https://img.shields.io/github/go-mod/go-version/kn-lim/go-yugioh)
+[![codecov](https://codecov.io/gh/kn-lim/go-yugioh/branch/main/graph/badge.svg)](https://codecov.io/gh/kn-lim/go-yugioh)
+![License](https://img.shields.io/github/license/kn-lim/go-yugioh)
 
 go-yugioh is a Go client library for accessing the [Yu-Gi-Oh! API by YGOPRODeck](https://db.ygoprodeck.com/api-guide/) v7.
 
-## Feature
+## Features
 
 - Cards
   - Get card information with some prameters.
@@ -23,23 +23,23 @@ go-yugioh is a Go client library for accessing the [Yu-Gi-Oh! API by YGOPRODeck]
 ## Install
 
 ```bash
-go get -u github.com/Doarakko/go-yugioh/yugioh
+go get -u github.com/kn-lim/go-yugioh
 ```
 
 ## Documentation
 
-Check [GoDoc](https://pkg.go.dev/github.com/Doarakko/go-yugioh/yugioh) and [API document](https://db.ygoprodeck.com/api-guide/).
+Check [GoDoc](https://pkg.go.dev/github.com/kn-lim/go-yugioh) and [API document](https://db.ygoprodeck.com/api-guide/).
 
 ## Usage
 
-Please be carefull on the API rate limit.
+**Please be careful with the API rate limit.**
 
-> Rate Limiting on the API is enabled. The rate limit is 20 requests per 1 second. If you exceed this, you are blocked from accessing the API for 1 hour. We will monitor this rate limit for now and adjust accordingly.  
+> **Rate Limiting** on the API is enabled. The rate limit is **20 requests per 1 second**. If you exceed this, you are blocked from accessing the API for 1 hour. We will monitor this rate limit for now and adjust accordingly.  
 > [Yu-Gi-Oh! API Guide - YGOPRODECK](https://db.ygoprodeck.com/api-guide/)
 
 ## Example
 
-[Here](https://github.com/Doarakko/go-yugioh/tree/master/example) is the example code.
+[Here](https://github.com/kn-lim/go-yugioh/tree/main/examples) is the example code.
 
 ```go
 client := yugioh.NewClient()
@@ -82,6 +82,7 @@ Must first be Special Summoned (from your Extra Deck) during a Duel you Special 
 Nex page is https://db.ygoprodeck.com/api/v7/cardinfo.php?atk=gt3000&attribute=light&fname=dragon&misc=yes&num=5&type=Fusion+Monster&offset=5
 ```
 
-## License
+## Thanks
 
-MIT License
+- [YGOPRODeck](https://ygoprodeck.com/) for their API
+- [Doarakko](https://github.com/Doarakko) for their original work: https://github.com/Doarakko/go-yugioh
