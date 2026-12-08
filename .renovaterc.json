@@ -7,5 +7,10 @@
   "postUpdateOptions": [
     "gomodTidy",
     "gomodUpdateImportPaths"
-  ]
+  ],
+  "pre-commit": {
+    "enabled": true
+  },
+  "schedule": ["every weekend"],
+  "semanticCommits": "enabled",
 }
