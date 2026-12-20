@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/go-playground/validator/v10 v10.23.0
-	github.com/google/go-querystring v1.1.0
+	github.com/google/go-querystring v1.2.0
 )
 
 require (
